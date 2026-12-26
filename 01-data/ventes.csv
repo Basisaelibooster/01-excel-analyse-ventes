@@ -1,0 +1,121 @@
+﻿Date,Produit,Categorie,Region,Quantite,Prix_Unitaire,CA
+2026-02-11,Baskets,Vetements,Goma,3,40,120
+2026-08-28,Clavier USB,Electronique,Goma,6,18,108
+2026-03-19,Clavier USB,Electronique,Lubumbashi,16,18,288
+2026-05-06,T-shirt,Vetements,Lubumbashi,7,12,84
+2026-09-26,T-shirt,Vetements,Goma,1,12,12
+2026-01-30,Huile 5L,Alimentaire,Goma,4,14,56
+2026-01-15,Chaise plastique,Maison,Goma,11,15,165
+2026-08-17,Casque Bluetooth,Electronique,Goma,19,35,665
+2026-04-12,Clavier USB,Electronique,Goma,1,18,18
+2026-06-26,Chaise plastique,Maison,Matadi,1,15,15
+2026-02-19,Baskets,Vetements,Kinshasa,8,40,320
+2026-07-26,Smartphone A15,Electronique,Kinshasa,16,180,2880
+2026-04-06,Clavier USB,Electronique,Goma,16,18,288
+2026-07-19,Casque Bluetooth,Electronique,Goma,1,35,35
+2026-08-22,Smartphone A15,Electronique,Goma,9,180,1620
+2026-05-01,Clavier USB,Electronique,Lubumbashi,1,18,18
+2026-01-24,Smartphone A15,Electronique,Lubumbashi,15,180,2700
+2026-05-25,Smartphone A15,Electronique,Goma,16,180,2880
+2026-10-01,Sucre 5kg,Alimentaire,Kinshasa,1,6,6
+2026-08-04,Smartphone A15,Electronique,Kinshasa,2,180,360
+2026-06-02,Ventilateur,Maison,Lubumbashi,19,38,722
+2026-05-04,Jean,Vetements,Kinshasa,1,22,22
+2026-06-25,Sucre 5kg,Alimentaire,Lubumbashi,16,6,96
+2026-07-13,Riz 25kg,Alimentaire,Goma,19,32,608
+2026-11-13,Smartphone A15,Electronique,Lubumbashi,18,180,3240
+2026-02-04,Baskets,Vetements,Lubumbashi,4,40,160
+2026-02-19,Riz 25kg,Alimentaire,Kinshasa,16,32,512
+2026-06-19,Clavier USB,Electronique,Matadi,12,18,216
+2026-08-24,Chaise plastique,Maison,Lubumbashi,14,15,210
+2026-08-03,T-shirt,Vetements,Kinshasa,20,12,240
+2026-01-09,Huile 5L,Alimentaire,Kinshasa,19,14,266
+2026-03-13,Riz 25kg,Alimentaire,Goma,1,32,32
+2026-11-24,Sucre 5kg,Alimentaire,Kinshasa,2,6,12
+2026-04-17,Casque Bluetooth,Electronique,Matadi,7,35,245
+2026-01-14,Chaise plastique,Maison,Matadi,1,15,15
+2026-11-02,Ventilateur,Maison,Matadi,5,38,190
+2026-07-29,Riz 25kg,Alimentaire,Goma,11,32,352
+2026-03-02,Clavier USB,Electronique,Kinshasa,6,18,108
+2026-11-22,Clavier USB,Electronique,Matadi,19,18,342
+2026-03-03,Casque Bluetooth,Electronique,Lubumbashi,18,35,630
+2026-08-24,T-shirt,Vetements,Kinshasa,12,12,144
+2026-10-18,Jean,Vetements,Lubumbashi,8,22,176
+2026-06-03,Huile 5L,Alimentaire,Goma,20,14,280
+2026-02-12,Lampe LED,Maison,Kinshasa,17,9,153
+2026-11-07,Smartphone A15,Electronique,Goma,4,180,720
+2026-05-13,Huile 5L,Alimentaire,Kinshasa,12,14,168
+2026-10-21,Ventilateur,Maison,Kinshasa,20,38,760
+2026-07-23,Huile 5L,Alimentaire,Matadi,11,14,154
+2026-04-03,Chaise plastique,Maison,Lubumbashi,15,15,225
+2026-03-23,T-shirt,Vetements,Matadi,17,12,204
+2026-04-02,Jean,Vetements,Kinshasa,4,22,88
+2026-01-28,Ventilateur,Maison,Lubumbashi,13,38,494
+2026-09-15,Chaise plastique,Maison,Matadi,18,15,270
+2026-10-21,Lampe LED,Maison,Matadi,10,9,90
+2026-03-11,Casque Bluetooth,Electronique,Goma,12,35,420
+2026-02-06,T-shirt,Vetements,Matadi,15,12,180
+2026-08-26,Huile 5L,Alimentaire,Kinshasa,11,14,154
+2026-07-11,T-shirt,Vetements,Kinshasa,16,12,192
+2026-01-19,Lampe LED,Maison,Kinshasa,2,9,18
+2026-04-07,Riz 25kg,Alimentaire,Lubumbashi,4,32,128
+2026-05-02,Ventilateur,Maison,Lubumbashi,10,38,380
+2026-11-26,Chaise plastique,Maison,Lubumbashi,14,15,210
+2026-03-02,Ventilateur,Maison,Matadi,7,38,266
+2026-05-08,Jean,Vetements,Matadi,13,22,286
+2026-10-18,Smartphone A15,Electronique,Lubumbashi,10,180,1800
+2026-10-21,Lampe LED,Maison,Kinshasa,18,9,162
+2026-01-07,Riz 25kg,Alimentaire,Matadi,12,32,384
+2026-08-05,Huile 5L,Alimentaire,Matadi,14,14,196
+2026-09-06,Riz 25kg,Alimentaire,Kinshasa,19,32,608
+2026-01-15,Huile 5L,Alimentaire,Goma,14,14,196
+2026-04-24,T-shirt,Vetements,Kinshasa,8,12,96
+2026-07-19,Jean,Vetements,Lubumbashi,13,22,286
+2026-02-14,Jean,Vetements,Matadi,2,22,44
+2026-04-26,Riz 25kg,Alimentaire,Kinshasa,20,32,640
+2026-02-21,T-shirt,Vetements,Kinshasa,8,12,96
+2026-11-08,Jean,Vetements,Kinshasa,3,22,66
+2026-07-31,Jean,Vetements,Goma,4,22,88
+2026-07-23,Ventilateur,Maison,Lubumbashi,8,38,304
+2026-09-18,Sucre 5kg,Alimentaire,Goma,4,6,24
+2026-05-16,T-shirt,Vetements,Goma,14,12,168
+2026-03-16,Lampe LED,Maison,Lubumbashi,14,9,126
+2026-08-17,T-shirt,Vetements,Lubumbashi,17,12,204
+2026-05-30,Jean,Vetements,Matadi,16,22,352
+2026-01-14,T-shirt,Vetements,Lubumbashi,18,12,216
+2026-07-05,Sucre 5kg,Alimentaire,Lubumbashi,4,6,24
+2026-06-02,Smartphone A15,Electronique,Lubumbashi,20,180,3600
+2026-05-17,Sucre 5kg,Alimentaire,Kinshasa,15,6,90
+2026-06-02,Clavier USB,Electronique,Matadi,16,18,288
+2026-03-10,Lampe LED,Maison,Matadi,11,9,99
+2026-07-31,Ventilateur,Maison,Matadi,13,38,494
+2026-01-21,T-shirt,Vetements,Kinshasa,7,12,84
+2026-10-31,Ventilateur,Maison,Goma,13,38,494
+2026-02-14,Casque Bluetooth,Electronique,Lubumbashi,8,35,280
+2026-08-04,Casque Bluetooth,Electronique,Kinshasa,1,35,35
+2026-09-30,Clavier USB,Electronique,Matadi,19,18,342
+2026-02-12,Huile 5L,Alimentaire,Matadi,12,14,168
+2026-01-17,Riz 25kg,Alimentaire,Kinshasa,11,32,352
+2026-06-25,Jean,Vetements,Matadi,2,22,44
+2026-10-25,T-shirt,Vetements,Goma,15,12,180
+2026-05-14,Ventilateur,Maison,Matadi,8,38,304
+2026-11-07,Chaise plastique,Maison,Matadi,17,15,255
+2026-09-21,Jean,Vetements,Matadi,2,22,44
+2026-08-23,Ventilateur,Maison,Matadi,4,38,152
+2026-05-27,Chaise plastique,Maison,Matadi,17,15,255
+2026-09-28,Clavier USB,Electronique,Lubumbashi,6,18,108
+2026-10-30,T-shirt,Vetements,Kinshasa,19,12,228
+2026-10-08,Ventilateur,Maison,Lubumbashi,7,38,266
+2026-02-13,Casque Bluetooth,Electronique,Matadi,20,35,700
+2026-01-11,T-shirt,Vetements,Goma,20,12,240
+2026-02-12,Jean,Vetements,Kinshasa,7,22,154
+2026-02-20,Baskets,Vetements,Lubumbashi,3,40,120
+2026-11-20,Huile 5L,Alimentaire,Goma,12,14,168
+2026-06-08,Riz 25kg,Alimentaire,Goma,20,32,640
+2026-04-04,T-shirt,Vetements,Matadi,1,12,12
+2026-11-15,Lampe LED,Maison,Lubumbashi,18,9,162
+2026-10-02,Clavier USB,Electronique,Matadi,9,18,162
+2026-05-30,Smartphone A15,Electronique,Matadi,17,180,3060
+2026-03-24,Chaise plastique,Maison,Matadi,18,15,270
+2026-07-22,Casque Bluetooth,Electronique,Lubumbashi,13,35,455
+2026-08-12,Chaise plastique,Maison,Lubumbashi,10,15,150
